@@ -1,0 +1,15 @@
+models_convlstm.ipynb
+
+The first half (e.g., models_convlstm.ipynb:1-198) derives the ConvLSTMCell gating
+equations, initialization method, and the motivation for 1D convolutions. The code that
+follows defines ConvLSTMCell and multi-layer ConvLSTM model construction, forward pass,
+state initialization, an adaptive multi-layer structure, and the final linear projection.
+It provides a complete model implementation and includes example input/output shape
+descriptions and simple test code.
+
+main_convlstm.ipynb focuses on the full training and evaluation pipeline
+(e.g., main_convlstm.ipynb:1-220), including data loading and normalization,
+model/optimizer initialization, the training loop (with early stopping and validation),
+evaluation functions, metric logging, testing, and visualization outputs. This ensures the
+ConvLSTM model can be trained end-to-end and analyzed on the specified datasets
+(train/validation/evaluation/test).

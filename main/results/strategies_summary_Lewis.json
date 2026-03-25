@@ -1,0 +1,41 @@
+{
+  "model_name": "Lewis",
+  "strategies": [
+    {
+      "strategy_key": "model_directional",
+      "strategy_name": "Model (Directional)",
+      "avg_return": 0.00018747220242561237,
+      "num_trades": 3241,
+      "sharpe_ir": 0.3124845174347624,
+      "turnover": 4861.5,
+      "trade_freq": 19.291666666666668
+    },
+    {
+      "strategy_key": "momentum_directional",
+      "strategy_name": "Momentum (Directional)",
+      "avg_return": 2.411196133579476e-05,
+      "num_trades": 3057,
+      "sharpe_ir": 0.06315558793751022,
+      "turnover": 4612.958083832335,
+      "trade_freq": 18.305389221556887
+    },
+    {
+      "strategy_key": "model_delta_neutral",
+      "strategy_name": "Model (Delta-Neutral)",
+      "avg_return": -0.003041307693146615,
+      "num_trades": 3241,
+      "sharpe_ir": -4.87918330003972,
+      "turnover": 4861.5,
+      "trade_freq": 19.291666666666668
+    },
+    {
+      "strategy_key": "momentum_delta_neutral",
+      "strategy_name": "Momentum (Delta-Neutral)",
+      "avg_return": 0.0010429563921299147,
+      "num_trades": 3057,
+      "sharpe_ir": 1.0599946319412739,
+      "turnover": 4612.958083832335,
+      "trade_freq": 18.305389221556887
+    }
+  ]
+}

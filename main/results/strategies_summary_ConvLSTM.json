@@ -1,0 +1,32 @@
+{
+  "model_name": "ConvLSTM",
+  "run_tag": "residual_Feb22_024840",
+  "label_mode": "residual",
+  "signal_source": "predicted_residual_zscore",
+  "fee_per_trade": 0.0001,
+  "position_frac": 0.005,
+  "strategies": [
+    {
+      "strategy_key": "model_directional",
+      "strategy_name": "Model (Directional) [Predicted-Residual MR]",
+      "avg_return": 0.0022398017568402073,
+      "num_trades": 816,
+      "sharpe_ir": 1.7310050934497518,
+      "mdd": 0.020818038446810072,
+      "fitness": 0.002348557182395321,
+      "turnover": 1216.7573964497042,
+      "trade_freq": 4.828402366863905
+    },
+    {
+      "strategy_key": "model_delta_neutral",
+      "strategy_name": "Model (Delta-Neutral) [Predicted-Residual MR]",
+      "avg_return": 0.004998928665563154,
+      "num_trades": 816,
+      "sharpe_ir": 2.8496380866985365,
+      "mdd": 0.09262550520096724,
+      "fitness": 0.005775986625757704,
+      "turnover": 1216.7573964497042,
+      "trade_freq": 4.828402366863905
+    }
+  ]
+}

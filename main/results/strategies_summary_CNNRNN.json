@@ -1,0 +1,49 @@
+{
+  "model_name": "CNNRNN",
+  "strategies": [
+    {
+      "strategy_key": "model_directional",
+      "strategy_name": "Model (Directional)",
+      "avg_return": 0.0016451279545795763,
+      "num_trades": 4612,
+      "sharpe_ir": 2.5570730674682145,
+      "mdd": 0.022302658009320964,
+      "fitness": 0.0012506661963655765,
+      "turnover": 6877.065088757397,
+      "trade_freq": 27.28994082840237
+    },
+    {
+      "strategy_key": "momentum_directional",
+      "strategy_name": "Momentum (Directional)",
+      "avg_return": -2.4955752108758686e-05,
+      "num_trades": 3057,
+      "sharpe_ir": -0.08009399361473107,
+      "mdd": 0.2827092309560344,
+      "fitness": -5.891088216504969e-06,
+      "turnover": 4612.958083832335,
+      "trade_freq": 18.305389221556887
+    },
+    {
+      "strategy_key": "model_delta_neutral",
+      "strategy_name": "Model (Delta-Neutral)",
+      "avg_return": 0.002404143711981108,
+      "num_trades": 4612,
+      "sharpe_ir": 2.5165157205123205,
+      "mdd": 0.13342273918236403,
+      "fitness": 0.0014879155850347566,
+      "turnover": 6877.065088757397,
+      "trade_freq": 27.28994082840237
+    },
+    {
+      "strategy_key": "momentum_delta_neutral",
+      "strategy_name": "Momentum (Delta-Neutral)",
+      "avg_return": 0.0007312755722125656,
+      "num_trades": 3057,
+      "sharpe_ir": 0.8949291906635102,
+      "mdd": 0.3421080396503101,
+      "fitness": 0.000356319387417654,
+      "turnover": 4612.958083832335,
+      "trade_freq": 18.305389221556887
+    }
+  ]
+}

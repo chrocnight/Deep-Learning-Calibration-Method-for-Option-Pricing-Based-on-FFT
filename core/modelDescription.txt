@@ -1,0 +1,11 @@
+ConvLSTMCell is a gated unit responsible for state updates at a single time step.
+It replaces fully-connected operations with convolutions to compute the
+input gate / forget gate / candidate memory / output gate, and it combines the
+previous time step's hidden state and cell state into a new (h, c).
+
+ConvLSTM is a multi-layer stacked structure. It iterates over the input sequence
+across time steps and, layer by layer, calls each ConvLSTMCell while maintaining
+the (h, c) states of every layer. Finally, it maps the top layer's output to the
+target dimension via a linear layer to form the final prediction. Together,
+these components make up a complete ConvLSTM model.
+
